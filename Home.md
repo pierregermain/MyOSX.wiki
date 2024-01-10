@@ -1,5 +1,5 @@
 Welcome to the MyOSX wiki!
 
-keyboard layaout
+- altgr intl keyboard layout
 
 https://github.com/xv0x7c0/osx-us-altgr-intl
